@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>RTX Encore 2.5.0 · Hub 2.5.0</title>
-<meta name="description" content="RTX Encore 2.5.0 ajoute la mise à l’échelle spatiale MWSR, améliore XeSS et XeFG sous Vulkan et corrige des plantages liés à ReShade dans Townfall. Le Hub permet de changer la touche du menu en jeu et d’enregistrer des raccourcis.">
+<title>RTX Encore 2.5.2 · Hub 2.5.2</title>
+<meta name="description" content="RTX Encore 2.5.2 prend en charge le pilote NVIDIA 621.47 et corrige le rendu neuronal Vulkan avec ReShade 6.8 dans No Man’s Sky. Le Hub 2.5.2 reconnaît le nouveau pilote avec le mod correspondant.">
 <link rel="canonical" href="https://encore.nometa.fr/fr/">
 <link rel="alternate" hreflang="en" href="https://encore.nometa.fr/">
 <link rel="alternate" hreflang="fr" href="https://encore.nometa.fr/fr/">
@@ -14,8 +14,8 @@
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
 <link rel="preload" href="../assets/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
 <meta property="og:type" content="website">
-<meta property="og:title" content="RTX Encore 2.5.0 · Hub 2.5.0">
-<meta property="og:description" content="RTX Encore 2.5.0 ajoute la mise à l’échelle spatiale MWSR, améliore XeSS et XeFG sous Vulkan et corrige des plantages liés à ReShade dans Townfall. Le Hub permet de changer la touche du menu en jeu et d’enregistrer des raccourcis.">
+<meta property="og:title" content="RTX Encore 2.5.2 · Hub 2.5.2">
+<meta property="og:description" content="RTX Encore 2.5.2 prend en charge le pilote NVIDIA 621.47 et corrige le rendu neuronal Vulkan avec ReShade 6.8 dans No Man’s Sky. Le Hub 2.5.2 reconnaît le nouveau pilote avec le mod correspondant.">
 <meta property="og:url" content="https://encore.nometa.fr/fr/">
 <meta property="og:image" content="https://encore.nometa.fr/assets/social-card.png">
 <meta property="og:image:width" content="1200">
@@ -35,28 +35,27 @@
 
 <main>
 <div class="wrap hero">
-<span class="badge">RTX Encore 2.5.0 · Hub 2.5.0</span>
+<span class="badge">RTX Encore 2.5.2 · Hub 2.5.2</span>
 <h1>Plus d’images.<br>Plus de jeux.<br><em>RTX Encore.</em></h1>
-<p class="lead">RTX Encore 2.5.0 ajoute la mise à l’échelle spatiale MWSR, améliore XeSS et XeFG sous Vulkan et corrige des plantages liés à ReShade dans Townfall. Le Hub permet de changer la touche du menu en jeu et d’enregistrer des raccourcis.</p>
+<p class="lead">RTX Encore 2.5.2 prend en charge le pilote NVIDIA 621.47 et corrige le rendu neuronal Vulkan avec ReShade 6.8 dans No Man’s Sky. Le Hub 2.5.2 reconnaît le nouveau pilote avec le mod correspondant.</p>
 <p class="sub">Intel XeSS / XeFG, Pre-SR, le NR fovéal et Smooth Motion sur RTX 20 restent expérimentaux. La compatibilité dépend du jeu, de l’API graphique et des runtimes. <a href="https://github.com/SilyNoMeta/rtx-encore/issues/new/choose">Signaler un problème</a>.</p>
-<div class="actions"><a class="button primary" href="https://github.com/SilyNoMeta/rtx-encore-hub/releases/tag/v2.5.0">Télécharger Hub 2.5.0</a><a class="button" href="https://github.com/SilyNoMeta/rtx-encore/releases/tag/v2.5.0">Télécharger RTX Encore 2.5.0</a></div>
+<div class="actions"><a class="button primary" href="https://github.com/SilyNoMeta/rtx-encore-hub/releases/tag/v2.5.2">Télécharger le Hub 2.5.2</a><a class="button" href="https://github.com/SilyNoMeta/rtx-encore/releases/tag/v2.5.2">Télécharger RTX Encore 2.5.2</a></div>
 <p class="under">Windows 10 et 11, x64 · treize langues · s&#x27;installe sans droits d&#x27;administrateur</p>
 </div>
 
 <section class="news" id="features"><div class="wrap">
-<h2>RTX Encore 2.5.0 et Hub 2.5.0</h2>
+<h2>RTX Encore 2.5.2 et Hub 2.5.2</h2>
 <p class="sub">La compatibilité dépend du jeu, du GPU, de l’API et des runtimes. Sans DLSS natif, le mouvement est estimé et le HUD est traité avec l’image. Les essais du mainteneur incluent Les Sims 4, Skyrim et Elden Ring sur RTX 4090 ; ils ne certifient pas tous les jeux ni GPU. X5/X6 et Neural Rendering restent expérimentaux. Les corrections de la 2.1.0 ont été vérifiées par le mainteneur dans chaque jeu cité avec des builds de test, sur RTX 4090 ou RTX 3070 Ti Laptop ; les binaires finaux 2.1.0 n’ont pas de retest distinct en jeu.</p>
-<div class="news-grid"><div class="card"><h3>Mise à l’échelle spatiale MWSR</h3><p>MoonlightWeb Super Resolution, de Bruno Martin, devient le moteur spatial par défaut. NIS et FSR 1 restent disponibles sur les chemins compatibles sous DirectX 11, DirectX 12 et Vulkan.</p></div>
-<div class="card"><h3>XeSS et XeFG sous Vulkan</h3><p>L’accélération Tensor de XeSS SR est expérimentale et disponible sur les cartes NVIDIA compatibles. XeFG prend en charge davantage de formats de vecteurs du jeu. Dans Red Dead Redemption 2, XeSS SR peut reprendre après un repli temporaire sur DLSS.</p></div>
-<div class="card"><h3>ReShade et génération d’images</h3><p>Cette version corrige des plantages dans Townfall avec ReShade et DLSS-G, DLSS Super Resolution ou Ray Reconstruction. La build finale reste à retester dans Townfall. Les bandes noires peuvent encore faire basculer la génération d’images sur l’estimation du mouvement.</p></div>
-<div class="card"><h3>Touche du menu et raccourcis</h3><p>Choisissez la touche du menu Encore dans le Hub, appliquez-la aux jeux déjà installés et enregistrez vos raccourcis directement au clavier.</p></div>
+<div class="news-grid"><div class="card"><h3>NVIDIA 621.47</h3><p>Smooth Motion est pris en charge sur les configurations compatibles RTX 20 (DirectX 12), RTX 30 et RTX 40/50. Le pilote est aussi reconnu pour l’accélération Tensor expérimentale de XeSS et XeFG.</p></div>
+<div class="card"><h3>No Man’s Sky avec ReShade 6.8</h3><p>Un problème de compatibilité empêchait l’activation du rendu neuronal Vulkan. Le correctif a passé les tests automatisés et reste à vérifier en jeu.</p></div>
+<div class="card"><h3>Reconnaissance des pilotes dans le Hub</h3><p>Pour Smooth Motion, les pilotes NVIDIA 621.35 et 621.40 exigent le mod 2.5.1 ou ultérieur. Le pilote 621.47 exige le mod 2.5.2 ou ultérieur.</p></div>
 </div>
 </div></section>
 
 <section class="community wrap" aria-labelledby="community-title">
 <div>
 <h2 id="community-title">Le Discord de RTX Encore est ouvert</h2>
-<p>RTX Encore 2.5.0 ajoute la mise à l’échelle spatiale MWSR, améliore XeSS et XeFG sous Vulkan et corrige des plantages liés à ReShade dans Townfall. Le Hub permet de changer la touche du menu en jeu et d’enregistrer des raccourcis.</p>
+<p>RTX Encore 2.5.2 prend en charge le pilote NVIDIA 621.47 et corrige le rendu neuronal Vulkan avec ReShade 6.8 dans No Man’s Sky. Le Hub 2.5.2 reconnaît le nouveau pilote avec le mod correspondant.</p>
 </div>
 <a class="button discord" href="https://discord.gg/Zwmq4Xc2Br"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M20.317 4.37a19.8 19.8 0 0 0-4.885-1.515c-.21.38-.452.892-.62 1.3a18.2 18.2 0 0 0-5.42 0 14 14 0 0 0-.628-1.3 19.7 19.7 0 0 0-4.888 1.52C.785 8.95-.053 13.41.366 17.808a20 20 0 0 0 5.993 3.03c.484-.654.915-1.35 1.287-2.082a13 13 0 0 1-2.027-.966l.497-.386c3.908 1.82 8.16 1.82 12.022 0l.498.386a13 13 0 0 1-2.03.968c.372.73.802 1.427 1.287 2.08a20 20 0 0 0 5.995-3.03c.492-5.1-.84-9.52-3.571-13.438ZM8.02 15.1c-1.173 0-2.134-1.073-2.134-2.392s.94-2.394 2.134-2.394c1.205 0 2.155 1.083 2.134 2.394 0 1.32-.94 2.392-2.134 2.392Zm7.96 0c-1.173 0-2.134-1.073-2.134-2.392s.94-2.394 2.134-2.394c1.205 0 2.155 1.083 2.134 2.394 0 1.32-.93 2.392-2.134 2.392Z"/></svg>Rejoindre le Discord</a>
 </section>
@@ -154,7 +153,7 @@
 
 <div class="wrap cta">
 <h2>Prêt à l&#x27;essayer ?</h2>
-<div class="actions"><a class="button primary" href="https://github.com/SilyNoMeta/rtx-encore-hub/releases/tag/v2.5.0">Télécharger Hub 2.5.0</a><a class="button" href="https://github.com/SilyNoMeta/rtx-encore">RTX Encore, le mod</a></div>
+<div class="actions"><a class="button primary" href="https://github.com/SilyNoMeta/rtx-encore-hub/releases/tag/v2.5.2">Télécharger le Hub 2.5.2</a><a class="button" href="https://github.com/SilyNoMeta/rtx-encore">RTX Encore, le mod</a></div>
 </div>
 </main>
 
