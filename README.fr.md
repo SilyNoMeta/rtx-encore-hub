@@ -34,7 +34,7 @@ Il trouve vos jeux, installe le mod avec les fichiers NVIDIA qu'il lui faut, tie
 
 ## RTX Encore Hub 2.7.0
 
-**Version associée à RTX Encore 2.7.0.** Le Hub passe de 2.5.2 à 2.7.0 pour suivre le mod ; toutes les fonctions de la 2.5.2 sont inchangées.
+**Version associée à RTX Encore 2.7.0.** Le Hub ajoute le réglage Encore 192 de Ray Reconstruction et indique comment activer la protection affinée du preset C de DLSS-G.
 
 **[Télécharger le Hub 2.7.0](https://github.com/SilyNoMeta/rtx-encore-hub/releases/tag/v2.7.0)** · [Notes de version](docs/notes/2.7.0.fr.md) · [RTX Encore 2.7.0](https://github.com/SilyNoMeta/rtx-encore/releases/tag/v2.7.0)
 

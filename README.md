@@ -34,7 +34,7 @@ It finds your games, installs the mod with the NVIDIA files it needs, keeps all 
 
 ## RTX Encore Hub 2.7.0
 
-**Matches RTX Encore 2.7.0.** The Hub numbers go from 2.5.2 to 2.7.0 to follow the mod; every 2.5.2 feature is unchanged.
+**Matches RTX Encore 2.7.0.** The Hub adds the Encore 192 Ray Reconstruction toggle and describes refined anti-artifact protection for DLSS-G preset C.
 
 **[Download Hub 2.7.0](https://github.com/SilyNoMeta/rtx-encore-hub/releases/tag/v2.7.0)** · [Release notes](docs/notes/2.7.0.md) · [RTX Encore 2.7.0](https://github.com/SilyNoMeta/rtx-encore/releases/tag/v2.7.0)
 
