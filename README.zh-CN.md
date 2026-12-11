@@ -32,11 +32,11 @@
 
 </div>
 
-## RTX Encore Hub 2.5.3
+## RTX Encore Hub 2.7.0
 
-**配套 RTX Encore 2.5.3。** Hub 版本号从 2.5.2 升到 2.5.3 以与模组保持一致；2.5.2 的所有功能保持不变。
+**配套 RTX Encore 2.7.0。** Hub 版本号从 2.5.2 升到 2.7.0 以与模组保持一致；2.5.2 的所有功能保持不变。
 
-**[下载 Hub 2.5.3](https://github.com/SilyNoMeta/rtx-encore-hub/releases/tag/v2.5.3)** · [版本说明](docs/notes/2.5.3.zh-CN.md) · [RTX Encore 2.5.3](https://github.com/SilyNoMeta/rtx-encore/releases/tag/v2.5.3)
+**[下载 Hub 2.7.0](https://github.com/SilyNoMeta/rtx-encore-hub/releases/tag/v2.7.0)** · [版本说明](docs/notes/2.7.0.zh-CN.md) · [RTX Encore 2.7.0](https://github.com/SilyNoMeta/rtx-encore/releases/tag/v2.7.0)
 
 > [!NOTE]
 > **Windows x64。** 请打开[发布页面](https://github.com/SilyNoMeta/rtx-encore-hub/releases)并下载 `RTX-Encore-Hub-Setup-<version>.exe`，或无需安装的 `RTX-Encore-Hub-Portable-<version>.zip`。安装程序尚未进行代码签名，因此首次运行时 Windows 可能显示 SmartScreen 警告；每个发布版本都会给出安装程序的 SHA-256。Hub 与 RTX Encore 模组分别发布。

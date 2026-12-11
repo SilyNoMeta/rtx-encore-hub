@@ -32,11 +32,11 @@ It finds your games, installs the mod with the NVIDIA files it needs, keeps all 
 
 </div>
 
-## RTX Encore Hub 2.5.3
+## RTX Encore Hub 2.7.0
 
-**Matches RTX Encore 2.5.3.** The Hub numbers go from 2.5.2 to 2.5.3 to follow the mod; every 2.5.2 feature is unchanged.
+**Matches RTX Encore 2.7.0.** The Hub numbers go from 2.5.2 to 2.7.0 to follow the mod; every 2.5.2 feature is unchanged.
 
-**[Download Hub 2.5.3](https://github.com/SilyNoMeta/rtx-encore-hub/releases/tag/v2.5.3)** · [Release notes](docs/notes/2.5.3.md) · [RTX Encore 2.5.3](https://github.com/SilyNoMeta/rtx-encore/releases/tag/v2.5.3)
+**[Download Hub 2.7.0](https://github.com/SilyNoMeta/rtx-encore-hub/releases/tag/v2.7.0)** · [Release notes](docs/notes/2.7.0.md) · [RTX Encore 2.7.0](https://github.com/SilyNoMeta/rtx-encore/releases/tag/v2.7.0)
 
 > [!NOTE]
 > **Windows x64.** Open the [releases](https://github.com/SilyNoMeta/rtx-encore-hub/releases) and download `RTX-Encore-Hub-Setup-<version>.exe`, or `RTX-Encore-Hub-Portable-<version>.zip`, which installs nothing. The installer is not code-signed yet, so Windows may show a SmartScreen warning the first time; each release gives the SHA-256 of its installer. The Hub and the RTX Encore mod have separate releases.
