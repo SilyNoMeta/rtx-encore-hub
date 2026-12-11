@@ -34,7 +34,7 @@
 
 ## RTX Encore Hub 2.7.0
 
-**配套 RTX Encore 2.7.0。** Hub 新增 Encore 192 Ray Reconstruction 开关，并说明如何启用 DLSS-G 预设 C 的精细伪影保护。
+**配套 RTX Encore 2.7.0。** Hub 新增 Ray Reconstruction Performance 开关，并说明如何启用 DLSS-G 预设 C 的精细伪影保护。
 
 **[下载 Hub 2.7.0](https://github.com/SilyNoMeta/rtx-encore-hub/releases/tag/v2.7.0)** · [版本说明](docs/notes/2.7.0.zh-CN.md) · [RTX Encore 2.7.0](https://github.com/SilyNoMeta/rtx-encore/releases/tag/v2.7.0)
 
