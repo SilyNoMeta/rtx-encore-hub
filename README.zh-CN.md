@@ -14,8 +14,8 @@
 **[RTX Encore](https://github.com/SilyNoMeta/rtx-encore)** 的 Windows 配套应用。<br>
 它会找到您的游戏，连同所需的 NVIDIA 文件一起安装模组，让一切保持最新，并且随时可以把游戏恢复原状。
 
-[![最新版本](https://img.shields.io/github/v/release/SilyNoMeta/rtx-encore-hub?include_prereleases&style=for-the-badge&label=Latest&color=76b900)](https://github.com/SilyNoMeta/rtx-encore-hub/releases)
-[![下载量](https://img.shields.io/github/downloads/SilyNoMeta/rtx-encore-hub/total?style=for-the-badge&color=2f81f7)](https://github.com/SilyNoMeta/rtx-encore-hub/releases)
+[![最新版本](assets/badge-version.zh-CN.svg)](https://github.com/SilyNoMeta/rtx-encore-hub/releases/latest)
+[![下载量](assets/badge-downloads.zh-CN.svg)](https://github.com/SilyNoMeta/rtx-encore-hub/releases)
 [![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-db61a2?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/SilyNoMeta)
 [![加入 Discord](https://img.shields.io/badge/%E5%8A%A0%E5%85%A5_Discord-454FC4?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/Zwmq4Xc2Br)
 
@@ -32,11 +32,11 @@
 
 </div>
 
-## RTX Encore Hub 2.7.0
+## RTX Encore Hub 2.8.0
 
-**配套 RTX Encore 2.7.0。** Hub 新增 Ray Reconstruction Performance 开关，并说明如何启用 DLSS-G 预设 C 的精细伪影保护。
+**配套 RTX Encore 2.8.0。** Hub 新增 Flow Scale、缩短 DLSS-G 预热等待、Smooth Motion Low Latency，以及 MWSR 和 SGSR v1 空间缩放引擎。
 
-**[下载 Hub 2.7.0](https://github.com/SilyNoMeta/rtx-encore-hub/releases/tag/v2.7.0)** · [版本说明](docs/notes/2.7.0.zh-CN.md) · [RTX Encore 2.7.0](https://github.com/SilyNoMeta/rtx-encore/releases/tag/v2.7.0)
+**[下载 Hub 2.8.0](https://github.com/SilyNoMeta/rtx-encore-hub/releases/tag/v2.8.0)** · [版本说明](docs/notes/2.8.0.zh-CN.md) · [RTX Encore 2.8.0](https://github.com/SilyNoMeta/rtx-encore/releases/tag/v2.8.0)
 
 > [!NOTE]
 > **Windows x64。** 请打开[发布页面](https://github.com/SilyNoMeta/rtx-encore-hub/releases)并下载 `RTX-Encore-Hub-Setup-<version>.exe`，或无需安装的 `RTX-Encore-Hub-Portable-<version>.zip`。安装程序尚未进行代码签名，因此首次运行时 Windows 可能显示 SmartScreen 警告；每个发布版本都会给出安装程序的 SHA-256。Hub 与 RTX Encore 模组分别发布。
@@ -52,6 +52,7 @@
 
 | 版本 | 主要内容 |
 | :--- | :--- |
+| **[2.7.0](docs/notes/2.7.0.zh-CN.md)** | Ray Reconstruction Performance 开关、DLSS-G 预设 C 的精细保护。 |
 | **[2.4.0](docs/notes/2.4.0.zh-CN.md)** | 选择模组版本并回退到更早版本、逐遍 NR 位置、最低 33% 的自定义 DLSS 比例。 |
 | **[2.3.0](docs/notes/2.3.0.zh-CN.md)** | 配置 RTX Encore 2.3.0、对比 Neural Rendering 位置、安装 FSR 1。 |
 | **[2.2.0](docs/notes/2.2.0.zh-CN.md)** | NIS 及可选 FXAA/SMAA、叠加层预览与样式、DLSS-G Auto 覆盖。 |

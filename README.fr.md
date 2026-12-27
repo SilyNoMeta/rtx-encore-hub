@@ -14,8 +14,8 @@
 Le compagnon Windows de **[RTX Encore](https://github.com/SilyNoMeta/rtx-encore)**.<br>
 Il trouve vos jeux, installe le mod avec les fichiers NVIDIA qu'il lui faut, tient le tout à jour, et peut toujours remettre un jeu comme il était.
 
-[![Dernière version](https://img.shields.io/github/v/release/SilyNoMeta/rtx-encore-hub?include_prereleases&style=for-the-badge&label=Version&color=76b900)](https://github.com/SilyNoMeta/rtx-encore-hub/releases)
-[![Téléchargements](https://img.shields.io/github/downloads/SilyNoMeta/rtx-encore-hub/total?style=for-the-badge&label=T%C3%A9l%C3%A9chargements&color=2f81f7)](https://github.com/SilyNoMeta/rtx-encore-hub/releases)
+[![Dernière version](assets/badge-version.fr.svg)](https://github.com/SilyNoMeta/rtx-encore-hub/releases/latest)
+[![Téléchargements](assets/badge-downloads.fr.svg)](https://github.com/SilyNoMeta/rtx-encore-hub/releases)
 [![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-db61a2?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/SilyNoMeta)
 [![Rejoindre le Discord](https://img.shields.io/badge/Rejoindre_Discord-454FC4?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/Zwmq4Xc2Br)
 
@@ -32,11 +32,11 @@ Il trouve vos jeux, installe le mod avec les fichiers NVIDIA qu'il lui faut, tie
 
 </div>
 
-## RTX Encore Hub 2.7.0
+## RTX Encore Hub 2.8.0
 
-**Version associée à RTX Encore 2.7.0.** Le Hub ajoute le réglage Ray Reconstruction Performance et indique comment activer la protection affinée du preset C de DLSS-G.
+**Version associée à RTX Encore 2.8.0.** Le Hub ajoute Flow Scale, le préchauffage DLSS-G plus court, Smooth Motion Low Latency et les moteurs spatiaux MWSR et SGSR v1.
 
-**[Télécharger le Hub 2.7.0](https://github.com/SilyNoMeta/rtx-encore-hub/releases/tag/v2.7.0)** · [Notes de version](docs/notes/2.7.0.fr.md) · [RTX Encore 2.7.0](https://github.com/SilyNoMeta/rtx-encore/releases/tag/v2.7.0)
+**[Télécharger le Hub 2.8.0](https://github.com/SilyNoMeta/rtx-encore-hub/releases/tag/v2.8.0)** · [Notes de version](docs/notes/2.8.0.fr.md) · [RTX Encore 2.8.0](https://github.com/SilyNoMeta/rtx-encore/releases/tag/v2.8.0)
 
 > [!NOTE]
 > **Windows x64.** Ouvrez les [publications](https://github.com/SilyNoMeta/rtx-encore-hub/releases) et téléchargez `RTX-Encore-Hub-Setup-<version>.exe`, ou `RTX-Encore-Hub-Portable-<version>.zip`, qui n'installe rien. L'installateur n'est pas encore signé : Windows peut afficher un avertissement SmartScreen au premier lancement ; chaque publication donne le SHA-256 de son installateur. Le Hub et le mod RTX Encore ont des publications distinctes.
@@ -52,6 +52,7 @@ Il trouve vos jeux, installe le mod avec les fichiers NVIDIA qu'il lui faut, tie
 
 | Version | Ce qu’elle apportait |
 | :--- | :--- |
+| **[2.7.0](docs/notes/2.7.0.fr.md)** | Réglage Ray Reconstruction Performance, protection affinée du preset C de DLSS-G. |
 | **[2.4.0](docs/notes/2.4.0.fr.md)** | Choix de la version du mod et retour à une publication précédente, placement NR par passe, échelle DLSS jusqu’à 33 %. |
 | **[2.3.0](docs/notes/2.3.0.fr.md)** | Réglages de RTX Encore 2.3.0, comparaison des placements du Neural Rendering, installation de FSR 1. |
 | **[2.2.0](docs/notes/2.2.0.fr.md)** | NIS avec FXAA/SMAA en option, aperçu et styles de l’overlay, forçage de l’Auto de DLSS-G. |

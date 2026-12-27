@@ -14,6 +14,7 @@ from urllib.parse import unquote, urlsplit
 ROOT = Path(__file__).resolve().parents[1]
 # Run this copy from a prepared public checkout (copied as scripts/audit_public.py).
 ALLOWED = {
+    "docs/notes/2.8.0.md", "docs/notes/2.8.0.fr.md", "docs/notes/2.8.0.zh-CN.md",
     "docs/notes/2.7.0.md", "docs/notes/2.7.0.fr.md", "docs/notes/2.7.0.zh-CN.md",
     "docs/notes/2.5.3.md", "docs/notes/2.5.3.fr.md", "docs/notes/2.5.3.zh-CN.md",
     "docs/notes/2.5.2.md", "docs/notes/2.5.2.fr.md", "docs/notes/2.5.2.zh-CN.md",
@@ -53,6 +54,8 @@ ALLOWED = {
     "assets/logo.png", "assets/logo-light.png", "assets/hero.svg", "assets/hero.fr.svg",
     "assets/download.svg", "assets/download.fr.svg",
     "assets/hero.zh-CN.svg", "assets/download.zh-CN.svg",
+    "assets/badge-version.svg", "assets/badge-version.fr.svg", "assets/badge-version.zh-CN.svg",
+    "assets/badge-downloads.svg", "assets/badge-downloads.fr.svg", "assets/badge-downloads.zh-CN.svg",
     "docs/USER-GUIDE.md", "docs/USER-GUIDE.fr.md",
     "docs/NOTICES.md", "docs/NOTICES.fr.md",
     "docs/USER-GUIDE.zh-CN.md", "docs/NOTICES.zh-CN.md",
